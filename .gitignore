@@ -1,0 +1,51 @@
+# Dependencias y compilaciones de Node / Next.js
+node_modules/
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/build/
+frontend/next-env.d.ts
+*.tsbuildinfo
+
+# Entornos virtuales y compilados de Python (backend y worker)
+.venv/
+venv/
+ENV/
+backend/.venv/
+backend/venv/
+worker/.venv/
+worker/venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# Almacenamiento local de audios, stems y caché de procesamiento
+storage/
+backend/storage/
+worker/storage/
+*.wav
+*.mp3
+*.flac
+*.ogg
+
+# Variables de entorno y secretos
+.env
+.env.local
+.env.*.local
+
+# Bases de datos locales y volúmenes
+*.sqlite
+*.sqlite3
+*.db
+pgdata/
+redisdata/
+
+# Logs y archivos temporales del sistema / editores
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
